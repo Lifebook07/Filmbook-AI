@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Filmbook.ai — where memory writes the movie</title>
+    <meta name="description" content="Мы превращаем память в кино: сообщество, идеи, мини‑фильмы. Присоединяйся к сезону №1.">
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+    <meta property="og:title" content="Filmbook.ai">
+    <meta property="og:description" content="where memory writes the movie">
+    <meta property="og:image" content="assets/og.png">
+    <meta property="og:type" content="website">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="wrap">
+      <div class="brand">
+        <img src="assets/logo.svg" width="36" height="36" alt="Filmbook logo">
+        <span>Filmbook.ai</span>
+      </div>
+      <nav>
+        <a href="#about">О проекте</a>
+        <a href="#season">Сезон №1</a>
+        <a href="#join" class="btn small">Подписаться</a>
+      </nav>
+    </header>
+
+    <main class="wrap hero">
+      <div class="copy">
+        <h1>where <span class="accent">memory</span> writes the movie</h1>
+        <p class="lead">Комьюнити, где идеи оживляют искусство: сценарии, постеры, мини‑фильмы. 
+        Начинаем с тёплого лендинга и первого сезона.</p>
+        <div class="cta">
+          <a id="join" class="btn primary" href="https://example.com/subscribe" target="_blank" rel="noopener">Присоединиться</a>
+          <a class="btn ghost" href="#about">Как это работает</a>
+        </div>
+        <ul class="bullets">
+          <li>Бесплатный вход • Челленджи каждую неделю</li>
+          <li>Лучшие работы — в витрине Filmbook</li>
+          <li>Над проектом: Вика, Кося и Док 🐷</li>
+        </ul>
+      </div>
+      <div class="poster">
+        <div class="card">
+          <img src="assets/cover.png" alt="Filmbook cover">
+          <div class="caption">Сезон №1 — «За холстом: Джоконда»</div>
+        </div>
+      </div>
+    </main>
+
+    <section id="about" class="wrap section">
+      <h2>Что такое Filmbook.ai?</h2>
+      <p>Мы собираем идеи и превращаем их в кинематографические карточки: сценарные наброски, визуальные
+      постеры, короткие ролики. Проект родился на «коворкинг‑балконе», где Хрюнечка в наушниках изображает продюсера 🎧🐷</p>
+      <div class="grid">
+        <div class="tile">
+          <h3>Подача работ</h3>
+          <p>Присылай свои идеи и мини‑работы — текст, картинку или видео‑ссылку.</p>
+        </div>
+        <div class="tile">
+          <h3>Витрина</h3>
+          <p>Каждую неделю выбираем лучшее и показываем на главной.</p>
+        </div>
+        <div class="tile">
+          <h3>Мастерские</h3>
+          <p>Разбираем идеи, делимся фреймворками, растим проект бережно.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="season" class="wrap section">
+      <h2>Сезон №1 — тёплый старт</h2>
+      <ol class="steps">
+        <li><strong>Тема недели</strong> → объявление в соцсетях и на сайте.</li>
+        <li><strong>Интейк‑форма</strong> → отправь идею за 2 минуты.</li>
+        <li><strong>Витрина</strong> → лучшие работы каждую пятницу.</li>
+      </ol>
+      <p class="muted">*Больше деталей — скоро. Подписывайся, чтобы не пропустить.</p>
+    </section>
+
+    <footer class="wrap footer">
+      <div>© <span id="y"></span> Filmbook.ai · Сделано с теплом</div>
+      <div class="links">
+        <a href="#" aria-disabled="true">Правила</a>
+        <a href="#" aria-disabled="true">Политика</a>
+        <a href="mailto:hello@filmbook.ai">hello@filmbook.ai</a>
+      </div>
+    </footer>
+
+    <script>
+      document.getElementById('y').textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>
